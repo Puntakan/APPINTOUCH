@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>AppInTouch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="brand">AppInTouch</div>
+        <button class="burger" aria-controls="main-menu" aria-expanded="false">
+            <span class="burger-bars" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </span>
+        </button>
+    </header>
+
+    <div class="hero">
+        <h1>Recommended Recipes</h1>
+    </div>
+    
+    <div class="content">
+        <div class="carousel-container">
+            <ul class="recipe-list" data-duplicate="true" data-dup-count="2">
+                <li>
+                    <div class="recipe-card">
+                        <img src="images/recipes_1.jpg" alt="Thang Noodle" draggable="false"/>
+                        <div class="recipe-info">
+                            <h2 class="recipe-title">Pad Kra Pao</h2>
+                            <p class="recipe-details">20 mins | 4 servings</p>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="recipe-card">
+                        <img src="images/recipes_2.jpg" alt="Recipe 2" draggable="false"/>
+                        <div class="recipe-info">
+                            <h2 class="recipe-title">Khao Pad</h2>
+                            <p class="recipe-details">15 mins | 6 servings</p>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="recipe-card">
+                        <img src="images/recipes_3.jpg" alt="Recipe 3" draggable="false"/>
+                        <div class="recipe-info">
+                            <h2 class="recipe-title">Tom Yum</h2>
+                            <p class="recipe-details">30 mins | 8 servings</p>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
